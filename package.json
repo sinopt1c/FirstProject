@@ -1,0 +1,37 @@
+{
+  "name": "geodesy-training-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "prebuild": "expo prebuild",
+    "prebuild:ios": "expo prebuild --platform ios",
+    "prebuild:clean": "expo prebuild --clean",
+    "postinstall": "echo 'Patches already applied - skipping' || true"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.88.13",
+    "@react-three/fiber": "^8.15.11",
+    "@types/react": "~18.2.45",
+    "expo": "~50.0.0",
+    "expo-asset": "~9.0.2",
+    "expo-gl": "~13.0.1",
+    "expo-modules-core": "^3.0.29",
+    "expo-status-bar": "~1.11.1",
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-gesture-handler": "~2.14.0",
+    "react-native-reanimated": "~3.6.0",
+    "three": "^0.145.0",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "patch-package": "^8.0.1",
+    "typescript": "~5.3.0"
+  },
+  "private": true
+}
